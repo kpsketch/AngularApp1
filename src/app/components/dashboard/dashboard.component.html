@@ -1,0 +1,40 @@
+<div class="page">
+  <h1>User Profile Dashboard</h1>
+
+  <div class="grid">
+    <section class="card">
+      <h2>Profile</h2>
+      <app-user-card [user]="user"></app-user-card>
+
+      <div class="edit-section">
+  <input
+    type="text"
+    [(ngModel)]="user.name"
+    placeholder="Edit name"
+  />
+
+  <input
+    type="number"
+    [(ngModel)]="user.age"
+    placeholder="Edit age"
+  />
+</div>
+    </section>
+
+    <section class="card">
+      <h2>Status</h2>
+      <app-user-status
+        [isOnline]="user.isOnline"
+        (statusChanged)="onStatusChanged($event)">
+      </app-user-status>
+    </section>
+
+    <section class="card full">
+      <h2>Bio</h2>
+      <app-user-bio
+        [bio]="user.bio"
+        (bioChanged)="onBioChanged($event)">
+      </app-user-bio>
+    </section>
+  </div>
+</div>

@@ -1,0 +1,43 @@
+.page {
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.section {
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  padding: 18px;
+  background: #fff;
+}
+
+.section h2 {
+  margin-top: 0;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.edit-section {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.edit-section input {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+}

@@ -1,0 +1,12 @@
+<div class="status">
+  <p>
+    Status:
+    <strong [style.color]="isOnline ? 'green' : 'red'">
+      {{ isOnline ? 'Online' : 'Offline' }}
+    </strong>
+  </p>
+
+  <button (click)="toggleStatus()">
+    Toggle Status
+  </button>
+</div>
